@@ -53,6 +53,8 @@ The player controls a pirate in a closed 2D environment. The pirate can walk, ju
 
 **Level exits**
 
+**Saving/Loading**
+
 ### Story
 
 You, Crusty the Pirate, find yourself on an island full of crabs, sharks and starfish who stole your ship and your treasure. Fight them, recover your ship, collect coins and gems, so you can finally retire and sip drinks on the beach.
