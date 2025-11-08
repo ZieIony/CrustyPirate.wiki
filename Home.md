@@ -1,6 +1,6 @@
 # CrustyPirate
 
-Control Crusty the Pirate in a 2d platform environment. Fight enemies, collect treasure on 5 different levels.
+Control Captain Clown Nose in a 2d platform environment. Fight enemies, collect treasure on 5 different levels.
 
 It's a simple game created along a game development course on gamedev.tv. My goal was to learn how to make games using Unreal Engine 5. I already know C++, some game design, some graphics, and I made several small games before. The course comes with a pack of graphical and audio assets, as well as definitions of core gameplay loop and basic mechanics.
 
@@ -43,7 +43,45 @@ The player controls a pirate in a closed 2D environment. The pirate can walk, ju
 
 **Movement**
 
+Captain can move left, move right, and jump. To control Captain the player can use the keyboard or a gamepad. A double jump upgrade can be unlocked by collecting the double jump collectible.
+
+Movement using the keyboard:
+ - Move left using 'A'. Movement speed is constant.
+ - Move right using 'D'. Movement speed is constant.
+ - Jump using 'W'.
+ - Key bindings cannot be modified for simplicity.
+
+Movement using a gamepad:
+ - Move left/right by tilting the left analog stick to the left/right. Movement speed depends on the stick position. At maximum tilt movement speed is the same as when pressing 'A'/'D' on the keyboard.
+ - Jump using 'B' on the gamepad.
+
+Double jump means that the player can make Captain jump higher by pressing Jump key while Captain is mid-air. This additional jump can be done once per jump.
+
+Captain's horizontal speed can be controlled mid-air by using the same left/right movement controls.
+
 **Enemies**
+
+There are four types of enemies in CrustyPirate - Crabby, Pink Star, Fierce Tooth and Cannon. The first three are humanoid characters capable of walking, jumping and attacking in close range. Cannon is a stationary enemy shooting projectiles at steady rate.
+
+Crabby <img width="72" height="32" alt="Crabby" src="https://github.com/user-attachments/assets/60b6f742-7315-419d-9732-670e4c97df45" />
+
+This enemy sees well in both directions. It's not possible to sneak behind it.
+
+Pink Star <img width="34" height="30" alt="Pink Star" src="https://github.com/user-attachments/assets/19109294-7929-48db-9c39-5d3335923669" />
+
+This enemy jumps at the player character to attack. Keeping distance is key.
+
+Fierce Tooth <img width="34" height="30" alt="Fierce Tooth" src="https://github.com/user-attachments/assets/8e74c73e-7e47-408d-8bc7-b325b9108559" />
+
+This enemy is faster than the other two. If it spots you, it will close distance easily.
+
+Cannon <img width="40" height="26" alt="1" src="https://github.com/user-attachments/assets/3b9ad200-f7e5-4f83-aea6-04de23eb7159" />
+
+Cannons can't move or change direction of shooting, so make sure to attach from behind. They shoot at steady pace, so another option is to just wait for it to start reloading to attack.
+
+Other interactions:
+ - Cannon balls can damage other enemies, barrels and boxes.
+ - Enemies block each other, but can pass next to Cannons.
 
 **Combat system**
 
@@ -57,4 +95,4 @@ The player controls a pirate in a closed 2D environment. The pirate can walk, ju
 
 ### Story
 
-You, Crusty the Pirate, find yourself on an island full of crabs, sharks and starfish who stole your ship and your treasure. Fight them, recover your ship, collect coins and gems, so you can finally retire and sip drinks on the beach.
+You, Captain Clown Nose, find yourself on an island full of crabs, sharks and starfish who stole your ship and your treasure. Fight them, recover your ship, collect coins and gems, so you can finally retire and sip drinks on the beach.
