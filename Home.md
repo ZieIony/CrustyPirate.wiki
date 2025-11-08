@@ -1,17 +1,17 @@
 # CrustyPirate
 
-Control Captain Clown Nose in a 2d platform environment. Fight enemies, collect treasure on 5 different levels.
+Control Captain Clown Nose in a 2d platform environment. Fight enemies and collect treasure across five different levels.
 
-It's a simple game created along a game development course on gamedev.tv. My goal was to learn how to make games using Unreal Engine 5. I already know C++, some game design, some graphics, and I made several small games before. The course comes with a pack of graphical and audio assets, as well as definitions of core gameplay loop and basic mechanics.
+This is a simple game created along a game development course on gamedev.tv. My goal was to learn how to make games using Unreal Engine 5. I already knew C++, some game design, some graphics, and I had made several small games before. The course comes with a pack of graphical and audio assets, as well as definitions for the core gameplay loop and basic mechanics.
 
 ## Introduction
 
 ### Design pillars
 
- - Funkiness - visual assets and sound should play together to create a funny, colorful environment. Not realistic at all.
- - Interactivity - the player character and enemies should be able to interact with each other and with certain items on the map in a natural and predictable manner (for example cutting ropes with the sword).
- - Simple puzzles - the player should be required to solve simple puzzles like finding keys or maps to proceed to another level.
- - Advanced AI - enemies should do more than just patrol their platforms or go towards the player and attack.
+ - Funkiness - the visual assets and sound should work together to create a fun, colorful environment. Not at all realistic.
+ - Interactivity - the player character, enemies and certain items on the map should interact in natural and predictable ways (for example, cutting ropes with the sword).
+ - Simple puzzles - the player should solve simple puzzles such as finding keys or maps to in order proceed to another level.
+ - Advanced AI - enemies should do more than simply patrol their platforms or move toward the player to attack.
 
 ### Platform
 
@@ -19,7 +19,7 @@ The game should work on PC with a keyboard or a gamepad.
 
 ### Art style
 
-The visual style is predefined by the asset pack attached to the course. It's a simple, fun, colorful pixelart. All assets are 2D, and many of them are animated. Sounds attached to the course are limited and lack background music. Background music should match the visuals - be funky, simple, cheerful.
+The visual style is defined by the asset pack provided in the course. It's a simple, fun, colorful pixelart. All assets are 2D and many of them are animated. The sounds provided in the course are limited and there is no background music. The background music should match the visuals: funky, simple and cheerful.
 
 ### Technology
 
@@ -27,16 +27,16 @@ The technology is predefined by the course - it's Unreal Engine 5. While the cou
 
 ### Timeline
 
-The timeline was well defined, with my goal to finish the game before Pixel Heaven 2025, giving me around 4 weeks. With this hard deadline I planned finishing the base game in two weeks to have a lot of space for unforseen issues, delays caused by other daily tasks, some polishing, and adding more features if I have time.
+The timeline was well defined: my goal was to finish the game before Pixel Heaven 2025, giving me around four weeks. With this hard deadline, I planned to finish the base game in two weeks in order to have plenty of time for unforseen issues, delays caused by other daily tasks, polishing, and adding extra features if time permitted.
 
 ## Concept
 
 ### Core loop
 
-The player controls a pirate in a closed 2D environment. The pirate can walk, jump, and attack with a sword. There are three types of interactables in the world:
+The player controls a pirate in a closed 2D environment. The pirate can walk, jump and attack with a sword. There are three types of interactable objects in the world:
 
  - Enemies that can move around and attack the player.
- - Items that the player can collect to increase their score or heal the pirate.
+ - Items that the player can collect to increase their score or restore health.
  - Doors that lead to another level.
 
 ### Primary mechanics
@@ -93,7 +93,7 @@ Other interactions:
 
 There are two kinds of destructibles in CrustyPirate, both working the same - Barrel and Box. Both can be destroyed by attacking them with the sword, throwing sword or with a Cannon ball. After the destructible is destroyed it disappears leaving a bunch of collectibles behind. Barrel leaves more collectibles than Box.
 
-Destructibles block movement of the player character and enemies. Destructibles block throwing swords and Cannon balls. Destructibles can be jumped on and act as platforms for the player character and enemies.
+Destructibles block movement for both the player character and the enemies. They also block throwing swords and Cannon projectiles. Destructibles can be jumped onto and act as platforms for the player character and enemies.
 
 **Treasure chests**
 
