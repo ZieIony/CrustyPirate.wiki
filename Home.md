@@ -9,7 +9,7 @@ It's a simple game created along a game development course on gamedev.tv. My goa
 ### Design pillars
 
  - Funkiness - visual assets and sound should play together to create a funny, colorful environment. Not realistic at all.
- - Interactivity - the player and enemies should be able to interact with each other, and with certain items on the map in a natural and predictable manner (for example cutting ropes with the same sword attach).
+ - Interactivity - the player character and enemies should be able to interact with each other and with certain items on the map in a natural and predictable manner (for example cutting ropes with the sword).
  - Simple puzzles - the player should be required to solve simple puzzles like finding keys or maps to proceed to another level.
  - Advanced AI - enemies should do more than just patrol their platforms or go towards the player and attack.
 
@@ -85,13 +85,29 @@ Other interactions:
 
 **Combat system**
 
+**Health system**
+
 **Collectibles**
+
+**Destructibles**
+
+There are two kinds of destructibles in CrustyPirate, both working the same - Barrel and Box. Both can be destroyed by attacking them with the sword, throwing sword or with a Cannon ball. After the destructible is destroyed it disappears leaving a bunch of collectibles behind. Barrel leaves more collectibles than Box.
+
+Destructibles block movement of the player character and enemies. Destructibles block throwing swords and Cannon balls. Destructibles can be jumped on and act as platforms for the player character and enemies.
 
 **Treasure chests**
 
+Treasure chests are interactables placed in the level. Each treasure chest is locked initially. To unlock a treasure chest the player character needs to collect a key placed somewhere in the level, and then to move close enough to the treasure chest. When that happens, the treasure chest opens, the key is used, and a bunch of collectibles pop up around the chest.
+
 **Level exits**
 
+Each level ends with a level exit. Level exits using the island tileset look like flags, level exits using the ship tileset look like doors. To proceed to the next level the player character needs to move close enough to the level exit. The level exit needs to be enabled to work. To enable the level exit the player character needs to collect a map piece placed somewhere in the level. Level exits work in one direction.
+
 **Saving/Loading**
+
+### Secondary mechanics
+
+**Throwing swords**
 
 ### Story
 
